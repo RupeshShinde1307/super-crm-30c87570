@@ -1,0 +1,12 @@
+{
+    "name": "Task",
+    "module": "Super-crm-30c87570",
+    "doctype": "DocType",
+    "fields": [
+        {
+            "fieldname": "title",
+            "fieldtype": "Data",
+            "label": "Title"
+        }
+    ]
+}
